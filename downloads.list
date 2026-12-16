@@ -60,3 +60,4 @@ DOMAIN,download.oracle.com
 DOMAIN,download.java.net
 DOMAIN,downloads.gradle.org
 DOMAIN,services.gradle.org
+DOMAIN-WILDCARD,edge-*.*.icloud-content.com
