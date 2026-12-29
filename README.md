@@ -8,6 +8,7 @@
 | [proxy-exceptions.list](proxy-exceptions.list) | 广告拦截前的 Proxy 例外，含 WHOER 检测子域，普通匹配 |
 | [direct-exceptions.list](direct-exceptions.list) | 双端 DIRECT 例外，普通匹配 |
 | [orca-proxy.list](orca-proxy.list) | Mac 应用域名走 Proxy，登录例外优先，普通匹配 |
+| [cloud-transfers.list](cloud-transfers.list) | 网盘文件传输和 Drive API，普通匹配。排在广告和账号规则之后、Apple、Microsoft 和流媒体通用规则之前。与 `downloads.list` 重叠的两条直链由客户端在通用下载前单独分流。 |
 | [cloud-storage.list](cloud-storage.list) | 双端云盘策略，保留各端的下载和网页登录优先级，普通匹配 |
 | [accounts-global.list](accounts-global.list) | 海外账号走家宽，普通匹配 |
 | [payments-cn.list](payments-cn.list)、[payments-global.list](payments-global.list) | 国内支付直连，海外支付走专用策略 |
