@@ -5,7 +5,7 @@
 | 文件 | 用途与策略 |
 | --- | --- |
 | [ads-extra.list](ads-extra.list) | 补充广告拦截，双端 REJECT，扩展匹配 |
-| [proxy-exceptions.list](proxy-exceptions.list) | 广告拦截前的 Proxy 例外，含 WHOER 检测子域，普通匹配 |
+| [proxy-exceptions.list](proxy-exceptions.list) | 广告拦截前的 Proxy 例外，普通匹配。只收录 WHOER 检测后缀 `whrq.whoer.net` 和 `tcp.whoer.net`，普通站点另列。 |
 | [direct-exceptions.list](direct-exceptions.list) | 双端 DIRECT 例外，普通匹配 |
 | [orca-proxy.list](orca-proxy.list) | Mac 应用域名走 Proxy，登录例外优先，普通匹配 |
 | [cloud-transfers.list](cloud-transfers.list) | 网盘文件传输和 Drive API，普通匹配。排在广告和账号规则之后、Apple、Microsoft 和流媒体通用规则之前。与 `downloads.list` 重叠的两条直链由客户端在通用下载前单独分流。 |
