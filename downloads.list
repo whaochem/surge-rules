@@ -40,6 +40,8 @@ DOMAIN-SUFFIX,steamcontent.com
 DOMAIN,steamcdn-a.akamaihd.net
 DOMAIN,steamclient.download.steampowered.com
 DOMAIN,client-update.akamai.steamstatic.com
+DOMAIN,client-update.steamstatic.com
+DOMAIN,client-update.fastly.steamstatic.com
 DOMAIN,download.epicgames.com
 DOMAIN,download2.epicgames.com
 DOMAIN,download3.epicgames.com
